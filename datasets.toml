@@ -2185,6 +2185,25 @@ columns = [
 	{ name = "gnp", description = "Real GNP, billions of chained dollars, seasonally adjusted annual rate" },
 ]
 
+[[datasets]]
+id = "montreal_2014"
+title = "Montreal Weather 2014"
+domain = "Time series"
+description = "Daily weather of Montreal in 2014, one row per day from 1 January to 31 December: the highest, lowest and mean temperature and the total rain and snow. The example dataset of PivotTable.js for summaries by month and day of the week."
+rows = 365
+source = "Kruchten, N., PivotTable.js, example dataset Montreal Weather 2014 (examples/montreal_2014.csv)"
+url = "https://pivottable.js.org/examples/montreal_2014.csv"
+licence = "MIT, PivotTable.js"
+status = "open"
+columns = [
+	{ name = "date", description = "Day, 2014-01-01 to 2014-12-31" },
+	{ name = "max_temp", description = "Highest temperature of the day (degrees Celsius); Max Temp (C) in the source" },
+	{ name = "min_temp", description = "Lowest temperature of the day (degrees Celsius); Min Temp (C) in the source" },
+	{ name = "mean_temp", description = "Mean temperature of the day (degrees Celsius); Mean Temp (C) in the source" },
+	{ name = "total_rain", description = "Total rain of the day (mm); Total Rain (mm) in the source" },
+	{ name = "total_snow", description = "Total snow of the day (cm); Total Snow (cm) in the source" },
+]
+
 # ---------- Dynamical systems ----------
 
 [[datasets]]
@@ -2425,6 +2444,26 @@ columns = [
 	{ name = "age15to24", description = "Share of the population aged 15 to 24; to 1990" },
 	{ name = "retprice", description = "Average retail price of a pack of cigarettes (cents)" },
 	{ name = "prop99", description = "1 for California from 1989, 0 otherwise" },
+]
+
+# ---------- Cross-tabulation ----------
+
+[[datasets]]
+id = "canadian_parliament_2012"
+title = "Canadian Parliament 2012"
+domain = "Cross-tabulation"
+description = "The 308 members of the House of Commons of Canada in 2012, one row per member, with party, province, age and gender: the example dataset of PivotTable.js, for counts and averages by party, province and gender. The members for Yukon, the Northwest Territories and Nunavut are grouped as Territories. Age is missing for three members, as in the source."
+rows = 308
+source = "Kruchten, N., PivotTable.js, example dataset Canadian Parliament 2012 (examples/mps.csv)"
+url = "https://pivottable.js.org/examples/mps.csv"
+licence = "MIT, PivotTable.js"
+status = "open"
+columns = [
+	{ name = "Name", description = "Name of the member, surname first" },
+	{ name = "Party", description = "Party: Conservative, NDP (New Democratic Party), Liberal, Bloc Quebecois or Green" },
+	{ name = "Province", description = "Province the member represents; Territories for Yukon, the Northwest Territories and Nunavut" },
+	{ name = "Age", description = "Age of the member (years)" },
+	{ name = "Gender", description = "Female or Male" },
 ]
 
 # ---------- Spatial interaction ----------
