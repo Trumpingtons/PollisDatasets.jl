@@ -2635,6 +2635,27 @@ columns = [
 	{ name = "waiting", description = "Waiting time to the next eruption (minutes)" },
 ]
 
+[[datasets]]
+id = "earthquake_epicentres"
+title = "Earthquake Epicentres, 2000-2024"
+domain = "Density / mixtures"
+description = "The 3,729 earthquakes of magnitude 6 or more in the world from 2000 to 2024, with the time, latitude, longitude, depth and magnitude of each, from the earthquake catalogue of the US Geological Survey: a density on the sphere, along the boundaries of the tectonic plates."
+rows = 3729
+source = "U.S. Geological Survey, Earthquake Hazards Program (2025), Advanced National Seismic System (ANSS) Comprehensive Catalog of Earthquake Events and Products"
+url = "https://earthquake.usgs.gov/fdsnws/event/1/ (query of minimum magnitude 6, from 2000-01-01 to 2025-01-01, events of type earthquake)"
+licence = "U.S. public domain (USGS-authored data)"
+status = "public-domain"
+columns = [
+	{ name = "time", description = "Time of the earthquake, UTC, ISO 8601, to the second" },
+	{ name = "latitude", description = "Latitude of the epicentre, in decimal degrees" },
+	{ name = "longitude", description = "Longitude of the epicentre, in decimal degrees" },
+	{ name = "depth_km", description = "Depth of the hypocentre (km)" },
+	{ name = "magnitude", description = "Magnitude, of the type in magnitude_type" },
+	{ name = "magnitude_type", description = "Type of magnitude of the catalogue: mww, mwc, mwb, mw and others" },
+	{ name = "place", description = "The catalogue's description of the place" },
+	{ name = "usgs_id", description = "Identifier of the event in the USGS catalogue" },
+]
+
 # ---------- Market baskets ----------
 
 [[datasets]]
