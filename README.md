@@ -62,10 +62,6 @@ Install with `import Pkg; Pkg.add(url = "https://github.com/Trumpingtons/PollisD
 pdf = samplefile("sample.pdf")
 ```
 
-## Vignette
-
-[PollisDatasets.jl: the datasets of the examples](vignette/PollisDatasets.pdf)
-
 ## Licence
 
 The package code is MIT licensed. Each dataset keeps the terms of its original provider, recorded in `datasets.toml`; please cite the listed source when you use a dataset.
